@@ -11,8 +11,8 @@ here.
 | You want to | Read |
 |---|---|
 | Put the firmware on a tree for the first time (one flash over USB) | Ask the maker for the install guide |
-| Update a tree that already has it | Nothing to download: on the tree's page, **Config** tab, **Firmware update**, **Check for updates** |
-| Use the tree | [User manual (PDF)](https://one-more-led.github.io/xmas-tree/manual.pdf). On the tree: **Config** tab, **User manual** |
+| Update a tree that already has it | Nothing to download: on the tree's page, **Settings**, **Setup**, **Firmware update**, **Check for updates** (before 1.3.0: **Config** tab) |
+| Use the tree | [User manual (PDF)](https://one-more-led.github.io/xmas-tree/manual.pdf). On the tree: **Settings**, **User manual** |
 | See what changed in each version | [Release notes](https://one-more-led.github.io/xmas-tree/CHANGELOG.html), or the notes of each [release](../../releases) |
 
 ## The flashing tool
@@ -37,5 +37,5 @@ fetches it by itself.
 
 ## Problems and ideas
 
-Open an issue in this repository: [Issues](../../issues). Say which version the tree runs (Config tab,
-About) and what you saw.
+Open an issue in this repository: [Issues](../../issues). Say which version the tree runs (Settings, Setup,
+Firmware update) and what you saw.
